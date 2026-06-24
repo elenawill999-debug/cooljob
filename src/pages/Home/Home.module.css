@@ -1,0 +1,107 @@
+.hero {
+    background: #f3f8fc;
+    height: 480px;
+    position: relative;
+    padding: 80px 100px 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.hero h1 {
+    text-align: left;
+    max-width: 500px;
+    font-size: 64px;
+    line-height: 1.1;
+}
+
+.hero button {
+    padding: 14px 32px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.search {
+    margin-top: 30px;
+}
+
+.searchBox {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.searchBox input {
+    width: 260px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.searchBox button {
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+    cursor: pointer;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.categories span {
+    padding: 10px 18px;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.categories span:hover {
+    background: #111827;
+    color: white;
+}
+
+.hero {
+    background: #f3f8fc;
+    height: 4800px;
+    position: relative;
+
+    padding-left: 100px;
+    padding-right: 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.shape {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    width: 35%;
+    height: 55%;
+
+    background: #d7e8ff;
+
+    clip-path: polygon(0% 100%,
+            35% 35%,
+            100% 0%,
+            100% 100%);
+}

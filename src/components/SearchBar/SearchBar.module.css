@@ -1,0 +1,119 @@
+.searchSection {
+    padding: 80px 0 60px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 44px;
+    font-weight: 700;
+    color: #2B3A55;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+.searchFormWrapper {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    max-width: 800px;
+    border-radius: 8px;
+    padding: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+.iconInput {
+    height: auto;
+    object-fit: contain;
+    padding: 0 5px;
+}
+
+.divider {
+    width: 1px;
+    height: 30px;
+    background-color: #ddd;
+}
+
+.searchBtn {
+    background-color: #2B3A55;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.inputGroup {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 0 15px;
+    border-right: 1px solid #eee;
+}
+
+.input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    color: #333;
+}
+
+.inputGroup {
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    flex: 1;
+}
+
+.input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #333;
+}
+
+.searchBtn {
+    background-color: #2B3A55;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.companies {
+    margin-top: 40px;
+}
+
+.companiesTitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.logos {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    height: 24px;
+    object-fit: contain;
+    opacity: 0.7;
+}
+
+.iconInput:first-of-type(2) {
+    width: 250px;
+}
